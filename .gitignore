@@ -1,0 +1,25 @@
+# Entornos de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modelos entrenados (se regeneran con el notebook)
+*.keras
+*.h5
+
+# Datos (el código los descarga solo)
+*.csv.gz
+tensorflow_datasets/
+
+# Archivos basura de Windows y del sistema
+*Zone.Identifier
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editores
+.vscode/

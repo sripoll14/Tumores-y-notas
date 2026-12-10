@@ -1,0 +1,13 @@
+# Probado con Python 3.13 y TensorFlow 2.20 en WSL2 (Ubuntu).
+# Para usar la GPU NVIDIA en Linux/WSL2, instala tensorflow[and-cuda] en lugar de tensorflow.
+tensorflow>=2.20
+tensorflow-datasets
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+nltk
+lime
+wordcloud
+ipykernel
